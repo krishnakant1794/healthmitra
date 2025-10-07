@@ -1,0 +1,17 @@
+{
+  "app_name": "HealthMitra",
+  "slogan": "Your AI Health Companion",
+  "login": "Login / Sign Up",
+  "logout": "Logout",
+  "home": "Home",
+  "profile": "Profile",
+  "symptom_analyzer": "Symptom Analyzer",
+  "image_diagnosis": "Image Diagnosis",
+  "wearable_integration": "Wearable Integration",
+  "virtual_assistant": "Virtual Assistant",
+  "health_history": "Health History",
+  "start_analysis": "Start Analysis",
+  "welcome_guest": "Welcome to HealthMitra! Login to access all features.",
+  "welcome_user": "Welcome back, {{name}}!",
+  "nearby_doctors": "Suggest nearby doctors"
+}

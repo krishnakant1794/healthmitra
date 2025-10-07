@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Define CSS Variables for the brand colors */
+:root {
+  /* Brand colors */
+  --brand-cyan: #9EFCFF;
+  --white: #FFFFFF;
+
+  /* Other base variables */
+  --color-primary: var(--brand-cyan);
+  --color-text: #1f2937; /* Dark gray */
+  --color-bg: var(--white);
+}
+
+/* Base styles for the app */
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+/* Ensure mobile-first approach by default */
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
